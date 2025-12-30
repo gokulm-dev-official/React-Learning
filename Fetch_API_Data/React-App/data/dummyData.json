@@ -1,0 +1,36 @@
+{
+    "courses": [
+        {
+            "id": 1,
+            "name": "Jana Nayagan",
+            "price": 599,
+            "image": "http://localhost:3000/assets/jananayagan.jpg",
+            "rating": 5
+        },
+        {
+            "id": 2,
+            "name": "Leo",
+            "price": 299,
+            "image": "http://localhost:3000/assets/Leo.jpg",
+            "rating": 5
+        },
+        {
+            "id": 3,
+            "name": "Master",
+            "price": 199,
+            "image": "http://localhost:3000/assets/Master.jpg",
+            "rating": 5
+        },
+        {
+            "id": 4,
+            "name": "Audio Launch",
+            "price": 9999,
+            "image": "http://localhost:3000/assets/jananayagan.jpg",
+            "rating": 5
+        }
+    ]
+}
+
+"_command": npx json-server --watch data/dummyData.json --port 3000 --static ./data
+
+
